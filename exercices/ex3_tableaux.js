@@ -20,3 +20,9 @@ for (let i = 0; i < notes.length; i++) {
     }
 }
 
+
+//TEST
+console.log("Notes :", notes);
+console.log("Moyenne :", moyenne);
+console.log("Meilleure note :", meilleure);
+console.log("Nombre de notes ≥ 10 :", admis);

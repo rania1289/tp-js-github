@@ -5,3 +5,7 @@ function infosEtudiant(nom, note) {
         return nom + " : " + note + "/20 -> Ajourné";
     }
 }
+
+//TEST
+console.log(infosEtudiant("Hiba", 14));
+console.log(infosEtudiant("Aicha", 8));

@@ -16,3 +16,9 @@ function fizzBuzz(n) {
 
     }
 }
+
+
+
+
+//TEST
+fizzBuzz(20);
